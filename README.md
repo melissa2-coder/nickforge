@@ -10,7 +10,7 @@ Générateur de pseudos stylés et d'avatars pour les jeux vidéo — 100 % loca
 
 **Option 2 — en ligne (GitHub Pages) :**
 1. `Settings` → `Pages`
-2. Source : `Deploy from a branch` → branche `main` / dossier `/ (root)`
+2. « Build and deployment » → Source : `Deploy from a branch` → branche `main` / dossier `/ (root)` → `Save`
 3. L'app sera disponible sur `https://melissa2-coder.github.io/nickforge/`
 
 ## 🎮 Fonctionnalités
